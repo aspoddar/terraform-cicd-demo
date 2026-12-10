@@ -19,6 +19,6 @@ provider "azurerm" {
 }
 
 resource "azurerm_resource_group" "example" {
-  name     = "rg-cicd-demo"
+  name     = "rg-cicd-demo1"
   location = "Central India"
 }

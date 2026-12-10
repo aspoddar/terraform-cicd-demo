@@ -7,8 +7,8 @@ terraform {
   }
 
   backend "azurerm" {
-    resource_group_name  = "rg-insightflow-dev-platform"
-    storage_account_name = "stinsightflowdevny2twy"
+    resource_group_name  = "rg-devops-dev"
+    storage_account_name = "stgaccterraformcicd"
     container_name       = "tfstate"
     key                  = "prod.terraform.tfstate"
   }
@@ -19,6 +19,6 @@ provider "azurerm" {
 }
 
 resource "azurerm_resource_group" "example" {
-  name     = "rg-cicd-demo2"
+  name     = "rg-cicd-demo3"
   location = "Central India"
 }
